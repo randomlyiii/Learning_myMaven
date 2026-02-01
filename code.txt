@@ -1,0 +1,6 @@
+#先编译pom.xml配置文件
+mvn compile
+mvn clean                              #清理target文件
+mvn test
+mvn package                         #保存到target文件
+mvn install                             #安装到本地仓库

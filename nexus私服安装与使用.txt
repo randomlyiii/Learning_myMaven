@@ -1,0 +1,4 @@
+*\bin\install-nexus-service.bat
+nexus.exe run sonatypeNexusRepository
+http://localhost:8081
+nexus.exe stop sonatypeNexusRepository
